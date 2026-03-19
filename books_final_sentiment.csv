@@ -1,0 +1,21 @@
+Book Title,Price,Rating,Review_Text,Sentiment_Score,Sentiment_Label
+A Light in the Attic,51.77,3,Average read.,-0.15,Negative
+Tipping the Velvet,53.74,1,Waste of money.,-0.2,Negative
+Soumission,50.1,1,Terrible book.,-1.0,Negative
+Sharp Objects,47.82,4,Highly recommended!,0.2,Positive
+Sapiens: A Brief History of Humankind,54.23,5,This book is amazing!,0.7500000000000001,Positive
+The Requiem Red,22.65,1,Terrible book.,-1.0,Negative
+The Dirty Little Secrets of Getting Your Dream Job,33.34,4,Loved reading it.,0.7,Positive
+"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",17.93,3,"Not bad, but not great.",-0.02500000000000005,Negative
+The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,22.6,4,Highly recommended!,0.2,Positive
+The Black Maria,52.15,1,Did not like it at all.,0.0,Neutral
+"Starving Hearts (Triangular Trade Trilogy, #1)",13.99,2,Terrible book.,-1.0,Negative
+Shakespeare's Sonnets,20.66,4,A masterpiece.,0.0,Neutral
+Set Me Free,17.46,5,This book is amazing!,0.7500000000000001,Positive
+Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),52.29,5,Loved reading it.,0.7,Positive
+Rip it Up and Start Again,35.02,5,Highly recommended!,0.2,Positive
+"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",57.25,3,It was okay.,0.5,Positive
+Olio,23.88,1,Waste of money.,-0.2,Negative
+Mesaerion: The Best Science Fiction Stories 1800-1849,37.59,1,Waste of money.,-0.2,Negative
+Libertarianism for Beginners,51.33,2,Did not like it at all.,0.0,Neutral
+It's Only the Himalayas,45.17,2,Boring and slow.,-0.65,Negative
